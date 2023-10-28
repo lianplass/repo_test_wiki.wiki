@@ -7,7 +7,7 @@
 <ul>
 <li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#forms-of-artificial-intelligence">Forms of Artificial Intelligence</a></li>
 <li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#applications-in-planning-practice"</a>Applications in Planning Practice</li>
-<li><a href="[## Learn More About AI in Planning](https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#learn-more-about-ai-in-planning">Learn More About AI in Planning</a></li>
+<li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#learn-more-about-ai-in-planning">Learn More About AI in Planning</a></li>
 </ul>
 </td>
 </tr>
