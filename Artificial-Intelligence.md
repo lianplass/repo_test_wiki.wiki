@@ -5,9 +5,9 @@
 <td>
 <b>Contents:</b>
 <ul>
-<li><a href="# Data Analysis and Forecasting">Data Analysis and Forecasting</a></li>
-<li><a href="# Traffic Management and Optimization</a></li>
-<li><a href="## Data Analysis and Forecasting">Data Analysis and Forecasting</a></li>
+<li><a href="## Forms of Artificial Intelligence">Forms of Artificial Intelligence</a></li>
+<li><a href="## Applications in Planning Practice</a>Applications in Planning Practice</li>
+<li><a href="## Learn More About AI in Planning">Learn More About AI in Planning</a></li>
 </ul>
 </td>
 </tr>
@@ -15,7 +15,7 @@
 
 Artificial Intelligence (AI) has emerged as a pivotal tool in the realm of urban planning, contributing significantly to the efficiency, effectiveness, and sustainability of urban environments. Below are the various ways in which AI plays a crucial role in urban planning:
 
-##Types of Artificial Intelligence
+## Forms of Artificial Intelligence
 ### Machine Learning
 Machine Learning (ML) is a subset of artificial intelligence that enables computers to learn from data and improve their performance over time without being explicitly programmed. ML algorithms use statistical techniques to enable computers to "learn" from the data, identify patterns, and make predictions or decisions.
 
