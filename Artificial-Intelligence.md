@@ -1,6 +1,6 @@
 # Artificial Intelligence in Urban Planning
 
-Artificial Intelligence (AI) has emerged as a pivotal tool in the realm of urban planning, contributing significantly to the efficiency, effectiveness, and sustainability of urban environments. Below are the various ways in which AI plays a crucial role in urban planning:
+Artificial Intelligence (AI) has emerged as a pivotal tool in the realm of urban planning, contributing significantly to the efficiency, effectiveness, and sustainability of urban environments. **You can browse tools for planners that feature Artificial Intelligence by navigating to the [AI in Planning Tools and Platforms](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources/tree/main#ai-in-planning-tools-and-platforms) header in the urban-and-regional-planning-resources repository.** 
 
 <table>
 <tr>
