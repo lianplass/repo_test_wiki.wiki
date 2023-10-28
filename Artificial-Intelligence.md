@@ -61,6 +61,11 @@ AI supports real estate market analysis and land use planning by providing valua
 
 The integration of AI in urban planning is an evolving frontier with the potential to significantly enhance the livability and sustainability of urban areas. Through continuous advancements, AI promises to deliver more intelligent and responsive urban environments, meeting the complex demands of modern urbanization.
 
+## See Also
+* Act Like A Planner
+* Artificial Intelligence and Planning Practice (2022)
+* An Open Letter to the Planning Community Regarding Ethical Use of Artificial Intelligence in Planning
+
 ## References
 1. Act Like A Planner. (n.d.). Retrieved October 28, 2023, from https://apa-technology-division.github.io/like-a-planner
 2. Artificial Intelligence and Planning Practice. (n.d.). American Planning Association. Retrieved October 28, 2023, from https://www.planning.org/publications/document/9232733/
