@@ -7,7 +7,7 @@
 <ul>
 <li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#forms-of-artificial-intelligence">Forms of Artificial Intelligence</a></li>
 <li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#applications-in-planning-practice"</a>Applications in Planning Practice</li>
-<li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#learn-more-about-ai-in-planning">Learn More About AI in Planning</a></li>
+<li><a href="https://github.com/lianplass/repo_test_wiki/wiki/Artificial-Intelligence#references">References</a></li>
 </ul>
 </td>
 </tr>
@@ -61,7 +61,7 @@ AI supports real estate market analysis and land use planning by providing valua
 
 The integration of AI in urban planning is an evolving frontier with the potential to significantly enhance the livability and sustainability of urban areas. Through continuous advancements, AI promises to deliver more intelligent and responsive urban environments, meeting the complex demands of modern urbanization.
 
-## Learn More About AI in Planning
+## References
 * PAS Reports/Memos
 * Act Like a Planner
 
