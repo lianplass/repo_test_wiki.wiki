@@ -65,6 +65,9 @@ The integration of AI in urban planning is an evolving frontier with the potenti
 * Act Like A Planner
 * Artificial Intelligence and Planning Practice (2022)
 * An Open Letter to the Planning Community Regarding Ethical Use of Artificial Intelligence in Planning
+* Midjourney
+* ChatGPT
+* HuggingFace
 
 ## References
 1. Act Like A Planner. (n.d.). Retrieved October 28, 2023, from https://apa-technology-division.github.io/like-a-planner
