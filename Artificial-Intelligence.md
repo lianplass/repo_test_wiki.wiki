@@ -6,7 +6,7 @@
 <b>Contents:</b>
 <ul>
 <li><a href="## Forms of Artificial Intelligence">Forms of Artificial Intelligence</a></li>
-<li><a href="## Applications in Planning Practice</a>Applications in Planning Practice</li>
+<li><a href="## Applications in Planning Practice"</a>Applications in Planning Practice</li>
 <li><a href="## Learn More About AI in Planning">Learn More About AI in Planning</a></li>
 </ul>
 </td>
