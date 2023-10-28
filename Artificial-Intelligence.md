@@ -28,28 +28,28 @@ Artificial Intelligence (AI) has emerged as a pivotal tool in the realm of urban
 * **Neural Networks** are a set of algorithms modeled loosely after the human brain, designed to recognize patterns in data. They interpret sensory data through a kind of machine perception, labeling, or clustering raw input. Neural networks can adapt to changing input; so, the network generates the best possible result without needing to redesign the output criteria. They are the backbone of deep learning algorithms, which expand on neural networks by stacking them in a hierarchical structure to analyze various factors of data.
 
 ## Applications in Planning Practice
-### Data Analysis and Forecasting
+* **Data Analysis and Forecasting**
 AI analyzes vast amounts of urban data to identify trends and predict future scenarios. This predictive analysis assists in better planning and preparation for urban growth and various other changes.
 
-### Traffic Management and Optimization
+* **Traffic Management and Optimization**
 AI-based traffic management systems can significantly improve traffic flow, reduce congestion, and enhance safety by analyzing real-time traffic data and making dynamic adjustments to traffic signals and other control systems.
 
-### Infrastructure Monitoring and Maintenance
+* **Infrastructure Monitoring and Maintenance**
 AI facilitates real-time monitoring of urban infrastructure, identifying potential issues before they escalate. This proactive approach aids in timely maintenance, reducing costs and ensuring urban infrastructure's longevity.
 
-### Urban Design and Visualization
+* **Urban Design and Visualization**
 Advanced AI tools help in creating more accurate and interactive 3D models of urban environments. These models are crucial for visualizing urban design proposals and engaging stakeholders in the planning process.
 
-### Sustainable Urban Development
+* **Sustainable Urban Development**
 By analyzing various data sets, AI can provide insights into sustainable practices, optimizing resource allocation, and promoting eco-friendly urban development.
 
-### Public Engagement and Participation
+* **Public Engagement and Participation**
 AI can help in analyzing public feedback and engaging citizens in the urban planning process, thus promoting a more inclusive and democratic urban planning process.
 
-### Smart City Initiatives
+* **Smart City Initiatives**
 AI is a cornerstone of smart city initiatives, facilitating the integration of various urban systems to improve the overall quality of urban life.
 
-### Real Estate and Land Use Planning
+* **Real Estate and Land Use Planning**
 AI supports real estate market analysis and land use planning by providing valuable insights derived from historical and real-time data.
 
 The integration of AI in urban planning is an evolving frontier with the potential to significantly enhance the livability and sustainability of urban areas. Through continuous advancements, AI promises to deliver more intelligent and responsive urban environments, meeting the complex demands of modern urbanization.
