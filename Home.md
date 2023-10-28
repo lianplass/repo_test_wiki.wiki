@@ -5,7 +5,7 @@ The purpose of this Wiki is to provide a user-friendly way for Division members 
 To find resources on this wiki, use the **page search feature** in the navigation menu to the right.  
 
 **Keywords to Try:**
-"Artificial Intelligence" | "Climate Resilience" | "Reality Capture" | "Digital  Twins" | "Geographic Information Systems"
+"Artificial Intelligence", "Climate Resilience", "Reality Capture", "Digital  Twins", "Geographic Information Systems"
 
 **Interested in contributing to this Wiki?  Open a pull request here.**
 
